@@ -73,7 +73,7 @@ jobs:
         run: |
           if [ -f package.json ]; then echo "existe=true" >> "$GITHUB_OUTPUT"
           else echo "existe=false" >> "$GITHUB_OUTPUT"; echo "::notice::Sem package.json ainda (KD-02): gates de código pulados."; fi
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.app.outputs.existe == 'true'
         with:
           node-version-file: .nvmrc
